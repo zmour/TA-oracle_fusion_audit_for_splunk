@@ -416,7 +416,7 @@
     "meta": {
         "name": "TA-oracle_fusion_audit_for_splunk",
         "restRoot": "TA_oracle_fusion_audit_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "Oracle Fusion Cloud ERP Audit Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [
